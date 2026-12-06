@@ -54,7 +54,11 @@ The line:
   no randomness. Two runs produce byte-identical output.
 - Repo: https://github.com/Mitselwixel/hot-take
   (public, created after the 10:07 WIB opening).
-- Commit: verified live via authenticated `gh api` (see report).
+- Commit: 6d1926a66d36232617d4f125284a3b47b9420ba0, verified live
+  via authenticated `gh api` (commit page returns the SHA, all 5
+  files present). About set: description, homepage
+  https://make.fun/bounty/u-pucuys-hot-take-adf310bb,
+  topics bounty, make-fun, makefun.
 
 ## Files
 
